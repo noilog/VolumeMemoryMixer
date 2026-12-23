@@ -1,0 +1,2 @@
+# VolumeMemoryMixer
+アプリごとの音量を出力デバイス別に記憶・復元するWindows用音量ミキサー
