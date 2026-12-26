@@ -6,7 +6,7 @@
 
 **[最新版をダウンロード（ZIP）](https://github.com/noilog/VolumeMemoryMixer/releases/latest/download/VolumeMemoryMixer-win-x64.zip)**　｜　[更新履歴・SHA-256](https://github.com/noilog/VolumeMemoryMixer/releases)
 
-Windows x64 対応　｜　インストール不要　｜　個人利用は全機能無料
+Windows x64 対応　｜　インストール不要　｜　個人・法人ともに商用利用まで無料
 
 <p align="center">
   <img src="screenshots/popup.png" width="320" alt="出力機器ごとにアプリの音量が並ぶトレイの音量一覧">
@@ -76,6 +76,8 @@ Windows x64 対応　｜　インストール不要　｜　個人利用は全�
 
 このリポジトリはノイログが運営する VMM の公式配布ページです。ソースコードは公開していません。
 
-個人の PC で無料でご利用いただけます。ブログや動画での紹介、操作画面の掲載、[公式配布ページ](https://github.com/noilog/VolumeMemoryMixer)へのリンクは自由です。有料販売は禁止しています。転載・再配布、改変版の配布、他製品への同梱には作者の事前許可が必要です。詳しくは ZIP に同梱の「利用規約.txt」をご確認ください。
+個人・法人を問わず、商用・非商用ともに全機能を無料で利用できます。収益化した動画・配信での利用や、社内での複数 PC への導入・社内配布も可能です。
+
+ブログや動画での紹介、操作画面の掲載、[公式配布ページ](https://github.com/noilog/VolumeMemoryMixer)へのリンクは自由です。VMM 自体の有料販売は禁止しています。上記の範囲を超える転載・再配布、改変版の配布、他製品への同梱には作者の事前許可が必要です。詳しくは ZIP に同梱の「利用規約.txt」をご確認ください。
 
 © 2026 ノイログ
