@@ -82,7 +82,7 @@ Windows x64 対応　｜　インストール不要　｜　個人・法人と�
 
 VMMがお役に立ちましたら、開発を応援していただけるとうれしいです。ご支援は任意で、どなたでも全機能を無料でお使いいただけます。
 
-[OFUSEで応援する](https://ofuse.me/noilog) · [noteでチップを送る](https://note.com/noilog_official/n/n68207db3be15)
+[OFUSEで応援する（会員登録不要）](https://ofuse.me/noilog) · [noteでチップを送る](https://note.com/noilog_official/n/n68207db3be15)
 
 ## 配布・利用について
 
