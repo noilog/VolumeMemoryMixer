@@ -1,0 +1,98 @@
+Volume Memory Mixer Source Available License v1.0
+© 2026 ノイログ / Noilog
+制定 2026年12月28日（初版・改定なし） / Issued December 28, 2026 (first edition, no revisions)
+ライセンスの版番号はアプリの版番号とは別です。 / License and application versions are independent.
+
+日本語
+
+1. 適用範囲
+本条件は、VMMの本体・テストのソースコード、ビルドスクリプト（以下「コード」）と、
+コードから利用者が作成した実行ファイル等（以下「独自ビルド」）に適用します。
+変更を加えずに自分でビルドしたものも独自ビルドです。画像については第5項を適用します。
+ノイログが配布する公式版には docs/利用規約.txt が適用されます。公式版は個人・法人とも
+商用・非商用を問わず無料で利用でき、同一組織内で配布できます。この社内配布の許可は
+コードや独自ビルドには及びません。
+
+2. 許可すること
+どなたでもコードを閲覧・検証できます。ご自身だけで使用するために、コードを複製・改変し、
+ビルドして実行できます。著作権表示、作者名および本条件を保持してください。
+GitHubの利用規約が認めるサービス上の利用（閲覧やフォークを含みます）を妨げません。
+フォークにより、独自ビルドの一般配布や販売の許可が追加されることはありません。
+
+3. 販売・配布の制限
+コードまたは独自ビルドの全部または一部を販売することは禁止します。改変や改名をしても
+同様です。ダウンロード料金を徴収したり、有料会員限定の特典として提供したりすることも
+禁止します。作者名の削除・詐称や、独自ビルドを公式版と誤認させる表示を禁止します。
+第2項および第4項の範囲を除き、有償・無償や改変の有無を問わず、次の行為には
+ノイログの事前許可が必要です。
+・コードや独自ビルドの全部または一部を転載、公開、共有、再配布すること（社内配布を含む）
+・他の製品やサービスに組み込んで提供すること、または同梱して配布すること
+  （有料製品への付属、広告付きインストーラーでの配布を含む）
+配布許可だけで販売が許可されることはありません。
+
+4. 法令上の利用と一般的な技術
+法令で認められる引用その他の利用を制限しません。一般的なアイデアや技術を参考にして
+独自に実装することも制限しません。
+
+5. アイコン・画像
+本条件で許可されたビルドと実行に必要な範囲で、同梱アイコンを使用できます。
+VMMの紹介や解説には操作画面のスクリーンショットを掲載できます。これらの許可は、
+アイコン等を単体の素材として配布したり、他製品のロゴとして使用したりする許可を含みません。
+第三者の著作物、商標等の権利は各権利者に帰属します。第三者の権利を許諾するものではありません。
+
+6. 保証・サポート
+法令で認められる範囲で、コードと独自ビルドは無保証です。ノイログは独自ビルドの
+動作保証やサポートを行いません。
+
+7. 言語・問い合わせ
+日本語版と英語版に相違がある場合は日本語版を優先します。許可の申請には、対象のファイル、
+利用目的、配布先、料金の有無を添えて末尾の窓口へご連絡ください。
+
+English
+
+1. Scope
+These terms cover the VMM application and test source and build scripts ("Code"), and the
+executables and other builds you produce from the Code ("Custom Builds"), even without changes.
+Section 5 covers images. Official releases distributed by Noilog are governed by docs/利用規約.txt.
+Individuals and organizations may use official releases free of charge for commercial or
+noncommercial purposes and distribute them within the same organization. This internal
+distribution permission does not extend to the Code or Custom Builds.
+
+2. Permissions
+Anyone may inspect and verify the Code. You may copy, modify, build and run it for your own
+use only. Retain copyright notices, author attribution and these terms. Nothing here restricts
+use on GitHub permitted by its Terms of Service, including viewing and forking. Forking grants
+no additional permission to distribute Custom Builds publicly or sell them.
+
+3. Sales and distribution
+You may not sell all or part of the Code or Custom Builds, even after modifying or renaming
+them. Charging download fees and offering them as paid-members-only benefits are prohibited.
+Do not remove attribution, misrepresent authorship or present a Custom Build as official.
+Except as allowed by sections 2 and 4, the following require prior permission from Noilog,
+whether paid or free, modified or unmodified:
+- Reposting, publishing, sharing or redistributing all or part of the Code or Custom Builds,
+  including distribution within an organization.
+- Providing them as part of another product or service or bundling them for distribution,
+  including with paid products or through ad-supported installers.
+Permission to distribute alone does not authorize sales.
+
+4. Statutory rights and general techniques
+These terms do not restrict quotation or other uses permitted by law, or independent
+implementations based on general ideas or techniques.
+
+5. Icons and images
+You may use the included icon as needed to build and run VMM as permitted here. You may
+publish screenshots to introduce or explain VMM. These permissions do not include distributing
+images as standalone assets or using them as logos for other products. Third-party works and
+trademarks belong to their respective owners. No third-party rights are granted.
+
+6. Warranty and support
+To the extent permitted by law, the Code and Custom Builds are provided without warranty.
+Noilog does not guarantee the operation of or provide support for Custom Builds.
+
+7. Language and contact
+The Japanese text prevails if the two versions differ. For permission requests, specify the
+files, intended use, recipients and any fees using the contact form below.
+
+ノイログ / Noilog
+https://midnight-online.com/toiawae/

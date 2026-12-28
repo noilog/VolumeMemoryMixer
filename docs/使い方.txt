@@ -1,0 +1,363 @@
+﻿Volume Memory Mixer　1.1.0　Windows x64
+© 2026 ノイログ
+English starts on line 113. In Windows Notepad, press Ctrl+G, enter 113, then press Enter.
+
+■ 言語 / Language
+設定 → 一般 → 言語で「自動（Windows）」「日本語」「English」を選べます。自動では Windows の表示言語が日本語なら日本語、それ以外なら英語になります。
+Choose Auto (Windows), 日本語 or English under Settings → General → Language. Auto uses Japanese for Japanese Windows and English otherwise. No restart is required.
+
+■ はじめに
+初回の手動起動時に、言語・テーマ・トレイアイコン・表示サイズ・自動起動を選べます。
+「次へ」で操作例を確認し、「戻る」で選び直せます。「使い始める」で設定を反映してミキサーを開きます。
+案内後にミキサーを初めて閉じたときだけ、右下に常駐のお知らせが表示されます。約6秒で消えます。通知にカーソルを合わせると時間が止まり、クリックで閉じられます。
+「×」で閉じると常駐を続け、次回の手動起動時に再度表示します。ログイン時の自動起動では表示しません。
+「設定」→「このソフトについて」→「初回の使い方ガイドを開く」から再表示できます。
+VolumeMemoryMixer.exe を起動してください。アプリごとの音量記憶は標準でONです。
+音を出すアプリが自動で並びます。アプリの登録や管理者権限は不要です。
+専用版 StellaGuard と設定・自動起動は別です。同じアプリを同時に保護すると設定が競合することがあります。
+
+■ 音量を保護する
+初回はスピーカーの音量を下げてから対象アプリを起動してください。
+使用する出力機器の下で、アプリのアイコンにカーソルを合わせると名前が出ます。
+1. アプリの行を右クリックし「音量上限」をオンにします。初回は現在の音量（最大99％）が上限になります。右クリックメニュー内の金色のつまみを動かして、例えば20％に合わせます。
+2. 青いバーを動かして好きな音量（例 7％）に調整します。
+3. 音量は自動で記憶されます。アプリの行を右クリックし「音量を記憶」で個別にOFFにできます。
+   OFFにすると記憶値を消去し、上限と減音設定は残します。新規アプリの初期設定は「設定」→「音量保護」で変更できます。
+
+音量一覧の青いバーに表示される金色のひし形は、上限の位置を示す目印です。上限は右クリックメニューで変更・解除できます。金色の数値からプリセットも選べます。
+記憶は出力機器とアプリの組み合わせごとに保存します。別の機器でも使う場合はその機器の行で設定してください。
+新しい音声セッションを検出すると記憶音量を復元します。検出から500ミリ秒（0.5秒）未満に外部から再び100％に変更された場合も復元します。
+500ミリ秒以降は、Windows ミキサーなどでの100％への変更も通常の音量変更として記憶します。個別の音量上限は引き続き優先されます。
+その後も上限は有効です。上限超過による自動補正や非アクティブ時の一時減音で記憶値を上書きしません。
+非アクティブ時の消音は音量を一時的に0％にします。減音中はつまみが通常の音量、右の数字が実際の音量です。
+減音中に音量バーにカーソルを合わせると、通常音量・現在音量・上限を確認できます。数値をクリックすると通常音量を編集します。
+「補正履歴」は起動中のみ記録され、アプリと機器ごとに直近の最大12件を表示します。
+
+■ トレイアイコン
+「設定」→「トレイと操作」で6種類から選択できます。Windowsのタスクバーのライト・ダークに合わせて色が変わります。
+左クリック　音量一覧を開く。外側をクリックして閉じる
+右クリック　既定の出力を切り替える、独立ミキサー、設定、保護の一時停止、終了
+「Windows のサウンド設定」にマウスを合わせると、隣に音量ミキサー・サウンド・再生デバイスが表示されます。
+メニューの上部に現在の出力機器と音量が表示されます。機器名をクリックすると既定の出力を変更します。
+右端のピンでよく使う機器を登録できます。ほかの機器は「すべてのデバイス」で選択・追加できます。
+最後のピンを外すと全機器の一覧に戻ります。ピン留めは左クリックの表示設定や音量保護に影響しません。
+中クリック　既定の出力のミュート切替
+ホイール　　既定の出力の音量を調整
+オレンジの点は保護の一時停止、赤い点はエラーです。カーソルを合わせると音量と記憶・上限の設定件数が出ます。
+見つからないときはタスクバーの隠れているアイコンを確認してください。exeの再実行でも一覧が開きます。
+
+■ 一覧とミキサー
+右端の音量をクリックして0～100を入力できます。Enterまたは別の欄への移動で確定、Escで取り消します。全角数字にも対応しています。音量保護中はアプリの上限が優先されます。
+ドラッグ中は右端に操作中の数値を即時表示します。マーカーの位置からドラッグしても音量だけが変わります。
+音量バー上の細い2本の線は左右のピークです。音量を絞ると動きも小さくなります。表示中のみ更新します。
+「設定」→「外観」→「表示サイズ」で小・標準・大を選べます。既定は標準です。
+「設定」→「外観」→「アプリ名の表示」でアイコンのみ（初期設定）、常に表示、マウスオーバーを選べます。ポップアップと独立ミキサーの両方に反映されます。
+アプリの行を右クリックし「アプリ名を変更」で別名を設定できます。別名は出力機器をまたいで共通で、音量設定には影響しません。「元の名前に戻す」で解除できます。
+ミュート中は×付きスピーカーを表示し、音量の数字はそのまま表示されます。
+機器名をクリックしてアプリを折りたためます。機器名の下のスピーカーは機器全体の音量です。PCアイコンはシステムサウンドで、検出時はスピーカーの直下に表示します。
+機器名または機器全体の音量バーを右クリックすると、既定の出力、ポップアップへの表示、トレイメニューへのピン留め、ミュートを変更できます。「デバイス設定」で出力機器の表示順を調整できます。
+各アイコンを左クリックするとミュート切替、バー上のホイールは音量微調整です。
+「設定」→「トレイと操作」で、トレイアイコンと音量バーのホイール操作を別々に切り替えられます。初期設定は両方オンです。
+「音量バー上でホイール操作」をオフにすると、バーの上でも音量を変えずに一覧をスクロールできます。
+アプリの行を右クリックして非アクティブ時の音量、出力先変更、履歴、設定解除を選べます。
+出力先の指定はWindowsに反映されます。アプリ独自の出力設定や環境によっては変更できない場合やアプリ再起動が必要な場合があります。
+独立ミキサーは横にスクロールできます。ピンで最前面に固定し、×でウィンドウを閉じても常駐は続きます。
+設定の「出力機器」でポップアップの表示機器・順番を変更できます。既定の機器は末尾です。
+「アプリ別設定」ではアプリ名や機器名で検索し、終了中のアプリの音量記憶・上限・減音を変更、解除できます。「データ管理」では設定の書き出し・読み込みができます。
+
+■ アプリの記憶削除と設定の初期化
+「設定」→「アプリ別設定」でアプリの行を開くか、「選択して削除」で複数の行を選びます。検索しても選択は残ります。
+検索中は選択済みの行を一覧の上部にまとめます。「選択を解除」で全件のチェックを外せます。検索欄を空にすると通常の並びに戻ります。
+「記憶音量だけ削除」は音量の記憶値を消し、上限・減音・記憶のオン／オフを残します。
+「個別設定ごと削除」は選んだ出力機器の個別設定も解除します。最後の機器を削除するとアプリの表示名も元に戻ります。
+記憶がオンの場合、次の音声セッションや本ソフトでの音量調整から再び記憶します。記憶させたくない場合は「音量を記憶」をオフにしてください。
+「設定」→「データ管理」では、アプリ別設定を残す初期化と、アプリ別設定も含めた初期化を選べます。ログイン時の自動起動と Windows の出力先は変わりません。
+削除前の設定は自動バックアップに残ることがあります。長期保存したい場合は操作前にエクスポートしてください。
+
+■ 設定の自動バックアップと復旧
+設定の保存先は %LOCALAPPDATA%\VolumeMemoryMixer です。
+新しい保存先に設定と控えがない場合は、旧版の %LOCALAPPDATA%\StellaGuardMix から設定と控えをコピーします。
+旧版のファイルは残ります。以降の設定変更は旧版には反映されません。
+前回の正常な設定を settings.xml.bak に1世代保存します。初回保存時や旧版からの移行時にも控えを作ります。
+起動時に settings.xml の破損や欠損を検出すると、正常な控えから復元してお知らせします。
+音量上限・記憶音量・記憶のオン／オフ・非アクティブ時の倍率など、音量保護に必要な項目の欠落や重複も検出します。
+インポート時も同じ検査を行い、破損を検出した場合は現在の設定を変更しません。
+インポートした設定は保存に成功してから適用します。保存できない場合は現在の音量設定を維持し、設定画面でお知らせします。
+破損したファイルは同じフォルダーに settings.xml.corrupt- で始まる別名で残します。
+復元後は、音を出す前に音量と上限をご確認ください。直近の変更は反映されていない場合があります。
+両方とも破損している場合は初期化せず終了し、音量保護も開始しません。
+手動で書き出した正常な設定があれば、破損ファイルを別の場所に保管し、控えのコピーを settings.xml という名前で保存して再起動してください。
+両方のファイルが存在しない場合は初回起動として扱います。長期保存には「設定」→「データ管理」→「エクスポート」をご利用ください。
+
+■ ソフトウェア更新
+「設定」→「一般」→「更新を自動で確認」は標準でオンです。起動後と以後24時間ごとにGitHubの公開リリースを確認します。
+「はい」でダウンロードと検証を行い、VMMを再起動します。再起動中は一時的に音量保護が止まります。
+配布用ZIPとSHA-256の検証情報が揃った版だけを通知します。
+新版のトレイ表示と音量監視の初回処理を確認してから、今回の更新用の控えを削除します。
+新版が起動直後に終了した場合や、30秒以内に起動を確認できない場合は旧版への復元と再起動を試みます。
+復元対象はプログラムと同梱の説明書・利用規約です。設定ファイルの復旧については上の「設定の自動バックアップと復旧」を参照してください。
+「いいえ」は今回だけ見送ります。「このバージョンをスキップ」はその版の自動通知を止めます。
+「設定」→「このソフトについて」→「更新を確認」ではスキップした版も確認できます。
+正式版の更新のみ確認します。設定やアプリ名は送信しません。
+
+■ 注意
+Windowsのアプリ別音量を監視します。音声そのものの大きさを制限する機能ではありません。
+音声セッションの検出・補正までの短い音や、ミキサーを経由しない音は防ぎきれません。
+アプリの識別には実行ファイルのパスまたはアプリIDを使用します。移動・機器の再登録時には再設定が必要な場合があります。
+自動起動はユーザーのスタートアップフォルダー内の VolumeMemoryMixer.lnk で管理します。初期状態では無効です。
+自動起動がオンの場合、別フォルダーに展開した新版を起動すると、VMMが作成したショートカットの起動先も切り替わります。先に旧版をトレイから終了してください。
+数値は直接入力してEnterで確定できます。起動時の上限はオフで無効、初めてオンにする場合は30％です。設定は %LOCALAPPDATA%\VolumeMemoryMixer\settings.xml に保存します。
+アンインストールは自動起動をオフにし、トレイから終了後、プログラムと不要になった設定を削除してください。
+
+================================================================
+[EN-GUIDE]
+Volume Memory Mixer (VMM) 1.1.0 for Windows x64
+© 2026 Noilog (ノイログ)
+
+Language
+
+Go to Settings > General > Language (設定 → 一般 → 言語). Choose English,
+日本語 (Japanese), or Auto (Windows). Auto uses Japanese if your Windows
+display language is Japanese and English otherwise. Changes in Settings
+take effect without restarting VMM.
+
+1. Getting started
+
+Run VolumeMemoryMixer.exe. VMM remembers app volumes by default. Apps
+appear automatically when they play audio. You do not need to register
+apps or run VMM as an administrator.
+
+The first time you start VMM manually, choose a language, theme, tray
+icon, mixer size, and whether to start VMM when you sign in. Select Next
+to see how the mixer works. Use Back to change your choices. Select
+Get started to apply them and open the mixer.
+
+The first time you close the mixer after setup, a notification in the
+lower-right corner tells you that VMM is still running in the system
+tray. It disappears after about six seconds. Hover to pause the timer
+or click the notification to dismiss it.
+
+If you close the setup guide with the X before finishing, VMM keeps
+running in the tray. The guide returns the next time you start VMM
+manually. It does not appear when VMM starts at sign-in. To reopen it,
+go to Settings > About > Open setup guide.
+
+VMM and the separate StellaGuard app have independent settings and
+startup options. Using both to protect the same app can cause conflicts.
+
+2. Protecting an app's volume
+
+Lower your speaker volume before starting the app for the first time.
+Under the output device you are using, hover over an app icon to see
+its name.
+
+1) Right-click the app row and turn on Volume limit. The first time
+   you enable it, VMM uses the current level, up to 99%. Drag the gold
+   slider in the menu to set a limit, for example 20%.
+2) Drag the blue slider to your preferred volume, for example 7%.
+3) VMM saves this level automatically. To stop saving it, right-click
+   the row and turn off Remember volume. This clears the saved level
+   and keeps the limit and background volume settings. To change the
+   defaults for new apps, go to Settings > Volume protection.
+
+The gold diamond on the blue slider marks the limit. Right-click the
+app row to change or disable it. Click the gold number in the menu
+to choose a preset.
+
+VMM saves a separate volume for each app and output device combination.
+To use another output, set the volume under that device as well.
+
+When VMM detects a new audio session, it restores the saved volume.
+If an external change sets the volume back to 100% less than 500 ms
+(0.5 seconds) after detection, VMM restores the saved level again.
+
+From 500 ms onward, VMM treats a change to 100% in the Windows volume
+mixer or another tool as a normal volume change and remembers it.
+The app's volume limit still takes priority. Automatic corrections
+above the limit and temporary background reductions do not overwrite
+the saved volume.
+
+Choosing Mute under Background volume temporarily sets the volume to
+0%. While the volume is reduced, the slider shows the normal level
+and the number on the right shows the actual level. Hover over the
+slider to see both levels and the limit. Click the number to edit
+the normal level.
+
+Adjustment history is kept only while VMM is running. It shows up to
+12 recent adjustments for each app and output device combination.
+
+3. Using the tray icon
+
+Choose one of six icons in Settings > Tray & controls. The icon adapts
+to the light or dark Windows taskbar.
+
+- Left-click to open the volume list. Click outside it to close it.
+- Right-click to switch the default output, open the standalone mixer
+  or Settings, pause protection, or quit VMM.
+- Middle-click to mute or unmute the default output.
+- Scroll over the icon to adjust the default output volume.
+
+Hover over Windows sound settings to open a submenu with Volume mixer,
+Sound, and Playback device.
+
+The top of the menu shows the current output device and volume. Click
+a device name to make it the default. Use the pin on the right to add
+a favorite. Open All devices to select or pin other devices. Unpinning
+the last favorite restores the full list. Pinning does not affect the
+left-click list or volume protection.
+
+An orange dot means protection is paused. A red dot indicates an error.
+Hover over the icon to see the volume and the number of saved levels
+and limits. If the icon is missing, check the hidden icons on the
+taskbar. Running VolumeMemoryMixer.exe again also opens the list.
+
+4. Using the volume list and mixer
+
+Click the number on the right and enter a value from 0 to 100. Press
+Enter or move to another field to apply it. Press Esc to cancel.
+Full-width digits are also accepted. App limits take priority while
+protection is active.
+
+The number updates as you drag. Even if you start dragging on the gold
+marker, only the volume changes. The two thin lines on the slider show
+left and right channel peaks. They move less at lower volumes and are
+updated only while visible.
+
+Under Settings > Appearance, choose a Display size of Small, Medium
+(the default), or Large. Under App names, choose Icons only (the
+default), Always, or On hover. These choices apply to both the pop-up
+and the standalone mixer.
+
+Right-click an app and choose Rename app to give it a display name.
+The name applies across outputs without affecting volume settings.
+Choose Restore original name to remove it.
+
+Click a device name to collapse its apps. The speaker below the name
+controls the whole device. A PC icon directly below the speaker
+represents system sounds when detected. Click an icon to toggle mute.
+A muted speaker has an X, and the volume number stays visible.
+
+Right-click a device name or its master volume slider to change the
+default output, show or hide the device in the pop-up, pin it to the
+tray menu, or toggle mute. Open Device settings to reorder outputs.
+In Settings > Outputs, choose which devices appear in the pop-up and
+in what order. The default device always appears last.
+
+Scroll over a volume slider for fine adjustments. Settings > Tray &
+controls has separate switches for scrolling over the tray icon and
+over sliders. Both are on by default. Turn off Scroll over volume
+sliders to scroll the list without changing the volume.
+
+Right-click an app row to adjust Background volume, change the output,
+view adjustment history, or reset settings. Output assignments apply
+to Windows. An app's own output settings or your system configuration
+may prevent switching or require you to restart the app.
+
+The standalone mixer scrolls horizontally. Use the pin to keep it on
+top. Closing the window with the X leaves VMM running in the tray.
+
+In Settings > App settings, search by app or device name. You can
+change or clear saved levels, limits, and background settings even
+when an app is closed. Use Settings > Data to export or import settings.
+
+5. Clearing saved volumes and resetting settings
+
+In Settings > App settings, expand a row or choose Select to delete
+to select multiple rows. Searching keeps your selections and groups
+selected rows at the top. Choose Deselect all to clear the selection.
+Clear the search field to restore the usual order.
+
+- Clear volume removes the saved level and keeps the limit, background
+  settings, and the Remember volume switch in its current state.
+- Delete settings also removes custom settings for the selected
+  outputs. Removing the last output restores the original app name.
+
+If Remember volume is on, VMM starts saving again at the next audio
+session or when you adjust the volume in VMM. Turn it off to prevent
+future saves.
+
+In Settings > Data, choose Reset but keep apps or Reset including apps.
+Neither changes startup at sign-in or Windows output assignments.
+
+The automatic backup may still contain deleted settings. For a lasting
+copy, export your settings before deleting or resetting them.
+
+6. Automatic backup and recovery
+
+VMM stores settings in %LOCALAPPDATA%\VolumeMemoryMixer. If neither
+settings nor a backup exists there, VMM copies them from the older
+%LOCALAPPDATA%\StellaGuardMix folder if available. The old files stay
+in place and do not receive future changes.
+
+VMM keeps one previous valid copy in settings.xml.bak. It also creates
+a backup on the first save and when migrating from an older version.
+
+If settings.xml is missing or damaged at startup, VMM restores a valid
+backup and notifies you. It checks for missing or duplicate protection
+settings, including limits, saved levels, memory switches, and
+background volume percentages. Damaged files stay in the same folder
+under names beginning with settings.xml.corrupt-.
+
+After recovery, check volumes and limits before playing audio. Recent
+changes may be missing.
+
+Imports use the same checks. A damaged import leaves your current
+settings unchanged. VMM applies imported settings only after saving
+them successfully. If saving fails, VMM keeps your current volume
+settings and displays a message in Settings.
+
+If both files are damaged, VMM exits without resetting settings or
+starting volume protection. If you have a valid export, move the
+damaged files to a safe location, put a copy of the export in the
+settings folder under the name settings.xml, and restart VMM.
+
+If both files are absent and there is nothing to migrate, VMM treats
+this as a first launch. For long-term backups, use Settings > Data >
+Export.
+
+7. Software updates
+
+Settings > General > Check for updates automatically is on by default.
+VMM checks public GitHub releases after startup and every 24 hours.
+It checks stable releases only and does not send settings or app names.
+You receive an update prompt only when both the ZIP and SHA-256
+verification information are available.
+
+- Yes downloads and verifies the update, then restarts VMM. Volume
+  protection pauses briefly during the restart.
+- No dismisses this prompt only.
+- Skip this version stops automatic prompts for that release. To check
+  skipped versions, go to Settings > About > Check for updates.
+
+VMM removes the temporary update backup after confirming that the new
+version has added its tray icon and completed its first monitoring
+cycle. If the new version exits just after launch or startup cannot be
+confirmed within 30 seconds, VMM tries to restore and restart the
+previous version.
+
+Rollback covers the program, this guide, and the terms of use. For
+settings recovery, see Section 6.
+
+8. Precautions and removal
+
+VMM monitors per-app volume settings in Windows. It does not limit the
+loudness of the audio signal itself. Brief sounds may play before VMM
+detects and adjusts a session. Audio that bypasses the mixer may also
+escape protection.
+
+VMM identifies apps by executable path or app ID. You may need to
+configure an app again after moving it or registering a device again.
+
+Startup at sign-in is off by default. VMM manages it through
+VolumeMemoryMixer.lnk in your user Startup folder. If it is enabled
+and you extract a newer version to another folder, running that copy
+updates the shortcut created by VMM. Quit the old version from the
+tray first.
+
+You can enter numeric values directly and press Enter to apply them.
+Startup limit has no effect while off. The first time you enable it,
+the limit is 30%. Settings are saved in
+%LOCALAPPDATA%\VolumeMemoryMixer\settings.xml.
+
+To uninstall, turn off startup at sign-in, quit VMM from the tray,
+then delete the program files and any settings you no longer need.

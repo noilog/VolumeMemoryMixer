@@ -94,10 +94,16 @@ If VMM helps you, you’re welcome to support its development. Contributions are
 
 ## Distribution and terms of use
 
-This is the official distribution repository for VMM, maintained by Noilog. The source code is not publicly available.
+**Official releases** are free for individuals and organizations, including business use, monetized videos and streams, installation on multiple PCs and distribution within the same organization. Selling VMM itself is prohibited. External redistribution and bundling require prior permission. See the [official release terms](docs/利用規約.txt) for details.
 
-Individuals and organizations may use all features free of charge for commercial and noncommercial purposes. This includes monetized videos and live streams, use on multiple PCs, and internal distribution within your organization.
+**[Source code](src/)** is available so you can check how VMM works and what it sends over the network. You may inspect and verify it, modify and build it for your own use only, and fork it under GitHub’s Terms of Service.
 
-You’re welcome to feature VMM in blog posts or videos, share screenshots, and link to the [official distribution page](https://github.com/noilog/VolumeMemoryMixer). You may not sell VMM itself. Reposting or redistributing VMM beyond the permitted uses above, distributing modified versions, or bundling VMM with other products requires prior permission from Noilog. See `利用規約.txt` in the ZIP for the full terms.
+- Do not sell any part of the code or custom builds, charge for downloads or offer them as paid membership benefits.
+- Reposting code, distributing custom builds (even internally) and bundling with other products or ad-supported installers require prior permission, even when free. Custom builds are unsupported, including builds of unchanged code.
+- Keep author attribution and copyright notices. Screenshots in reviews and tutorials and links to the [official page](https://github.com/noilog/VolumeMemoryMixer) are welcome.
+
+[Source Available License v1.0, including image terms](LICENSE) · [Request permission](https://midnight-online.com/toiawae/)
+
+[Build instructions](BUILD.md) · [Privacy and network access](PRIVACY.md)
 
 © 2026 Noilog (ノイログ)

@@ -1,0 +1,123 @@
+﻿Volume Memory Mixer（VMM）利用規約
+2026年12月26日改定　制作・配布：ノイログ　© 2026 ノイログ
+English starts on line 49. In Windows Notepad, press Ctrl+G, enter 49, then press Enter.
+
+■ 1．利用条件
+個人・法人を問わず、商用・非商用のどちらでも全機能を無料で利用できます。
+収益化した動画やライブ配信での利用、個人事業での利用、企業での業務利用も含みます。
+ご自身または同一組織内で利用するために、複数のPCへの導入、社内配布、バックアップができます。
+
+■ 2．著作権
+本ソフトの著作権はノイログに帰属します。第三者の著作物、アプリ名、商標などに
+関する権利は、それぞれの権利者に帰属します。
+
+■ 3．販売・再配布の制限
+本ソフト自体の有料販売は禁止します。作者名の削除や詐称も禁止します。
+第1項で認めた範囲を超えて、本ソフトを転載・再配布する場合、改変版を配布する場合、
+または他の製品に同梱して配布する場合は、事前にノイログの許可を得てください。
+
+■ 4．紹介・掲載
+ブログや動画での紹介、操作画面の掲載、公式配布ページへのリンクは自由です。
+第三者に本ソフトを紹介する際は、次の公式配布ページをご案内ください。
+https://github.com/noilog/VolumeMemoryMixer
+
+■ 5．外部通信とデータの取り扱い
+音量設定やアプリの情報は、お使いのPC内に保存します。
+VMMは更新の確認とダウンロードのためにGitHubに接続します。
+この通信で、記憶した音量やアプリ名を送信することはありません。
+更新の自動確認は「設定」→「一般」→「更新を自動で確認」でオフにできます。
+
+■ 6．音量に関する注意と免責
+音量の補正は音声セッションを検出した後に行います。最初の音や急な音量変化を
+完全に防ぐことはできません。初回や設定変更後は、出力音量を下げてお試しください。
+すべての環境での正常な動作や、他のソフトとの互換性は保証しません。
+ノイログの軽過失によって利用者に損害が生じた場合、賠償の範囲は通常生じる直接の
+損害に限ります。この制限は、ノイログに故意または重大な過失がある場合や、
+法令により責任の制限が認められない場合には適用しません。
+
+■ 7．サポート
+本ソフトの提供、更新、サポートの継続や、すべての不具合の修正は保証しません。
+
+■ 8．開発への支援
+支援は任意です。支援の有無で利用できる機能は変わりません。
+支援による個別対応や機能追加はお約束していません。
+
+■ 9．規約の変更
+規約を変更する場合は、変更内容と適用開始日を公式配布ページでお知らせします。
+
+================================================================
+[EN-TERMS]
+Volume Memory Mixer (VMM) Terms of Use
+Revised December 26, 2026
+Developed and distributed by Noilog (ノイログ). © 2026 Noilog
+
+1. Permitted use
+
+Individuals and organizations may use all features free of charge for
+commercial and noncommercial purposes. This includes monetized videos and
+live streams, use by sole proprietors, and use in business operations.
+
+You may install VMM on multiple PCs, distribute it internally, and make
+backup copies for your own use or for use within the same organization.
+
+2. Copyright
+
+Noilog owns the copyright in VMM. Rights in third-party works, app names,
+trademarks, and other third-party materials belong to their respective owners.
+
+3. Restrictions on sale and redistribution
+
+You may not sell VMM itself, remove the author's name, or misrepresent
+authorship.
+
+Beyond the uses permitted in Section 1, you must obtain Noilog's prior
+permission to repost or redistribute VMM, distribute a modified version,
+or distribute VMM bundled with another product.
+
+4. Reviews and links
+
+You are free to feature VMM in blog posts and videos, share screenshots
+of its interface, and link to the official distribution page. When
+recommending VMM to others, please direct them to the official page below.
+
+https://github.com/noilog/VolumeMemoryMixer
+
+5. Network access and data handling
+
+VMM stores volume settings and app information on your PC. It connects
+to GitHub to check for and download updates. VMM does not send saved
+volume levels or app names to GitHub during these connections.
+
+To turn off automatic checks, go to Settings > General and turn off
+“Check for updates automatically”.
+
+6. Volume precautions and liability
+
+VMM adjusts volume after it detects an audio session. It cannot prevent
+all initial sounds or sudden changes in volume. Lower your output volume
+before trying VMM for the first time or after changing settings.
+
+Noilog does not guarantee that VMM will work in every environment or
+that it will be compatible with other software.
+
+If you suffer loss due to slight negligence on the part of Noilog,
+compensation is limited to direct losses that ordinarily arise from
+such negligence. This limit does not apply in cases of intentional
+misconduct or gross negligence by Noilog, or where applicable law
+does not permit a limitation of liability.
+
+7. Support
+
+Noilog does not guarantee continued availability, updates, or support
+for VMM, or that all issues will be fixed.
+
+8. Supporting development
+
+Financial support is voluntary. Everyone has access to the same features
+regardless of whether they contribute. Contributions do not guarantee
+individual assistance or new features.
+
+9. Changes to these terms
+
+If these terms change, Noilog will announce the changes and their
+effective date on the official distribution page.

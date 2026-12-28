@@ -1,0 +1,16 @@
+/artifacts/
+/.vs/
+/.vscode/
+*.user
+*.suo
+*.log
+*.bak
+*.xml
+*.exe
+*.pdb
+*.zip
+*.pfx
+*.key
+.env*
+Thumbs.db
+Desktop.ini
