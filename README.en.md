@@ -1,4 +1,4 @@
-# Volume Memory Mixer (VMM) 1.1.0
+# Volume Memory Mixer (VMM) 1.1.1
 
 [日本語](README.md) · **English**
 

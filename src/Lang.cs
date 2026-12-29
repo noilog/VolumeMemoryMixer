@@ -89,7 +89,7 @@ internal static class Lang {
     internal static string Settings=>English?"Settings":"設定";
     internal static string AlwaysOnTop=>English?"Always on top":"最前面に固定";
     internal static string MixerRightClickAnApp=>English?"Mixer   ·   Right-click an app for settings":"音量ミキサー     ·     右クリックでアプリ設定";
-    internal static string ProtectionPaused=>English?"Protection paused   ":"保護を一時停止中　";
+    internal static string ProtectionPaused=>English?"Protection paused   ":"音量の自動調整を一時停止中　";
     internal static string RightClickForDeviceSettings=>English?"\nRight-click for device settings":"\n右クリックで出力機器の設定";
     internal static string LookingForPlaybackDevices=>English?"Looking for playback devices…":"再生デバイスを検索中…";
     internal static string ChooseDevices=>English?"Choose devices":"表示する機器を設定";
@@ -183,7 +183,7 @@ internal static class Lang {
     internal static string StepSizeForBoth=>English?"Step size for both":"変更幅（両方に適用）";
     internal static string TrayIcon=>English?"Tray icon":"トレイアイコン";
     internal static string AdaptsToTheTaskbarColor=>English?"Adapts to the taskbar color.":"タスクバーの明暗に合わせて自動で切り替わります。";
-    internal static string OrangeMeansProtectionIsPaused=>English?"Orange means protection is paused. Red indicates an error. Hover for volume and rule counts.":"オレンジの点は保護の一時停止、赤い点はエラーです。カーソルを合わせると音量と設定件数を確認できます。";
+    internal static string OrangeMeansProtectionIsPaused=>English?"Orange means protection is paused. Red indicates an error. Hover for volume and rule counts.":"オレンジの点は音量の自動調整が一時停止中、赤い点はエラーです。カーソルを合わせると音量と設定件数を確認できます。";
     internal static string CheckForUpdates=>English?"Check for updates":"更新を確認";
     internal static string SoftwareUpdates=>English?"Software updates":"ソフトウェア更新";
     internal static string IncludesSkippedVersions=>English?"Includes skipped versions.":"スキップした版も確認できます。";
@@ -217,7 +217,7 @@ internal static class Lang {
     internal static string CannotStartProtectionCheckFile=>English?"Cannot start protection. Check file permissions and free disk space.\n":"ファイルを読み書きできないため、音量保護を開始できません。アクセス権や空き容量をご確認ください。\n";
     internal static string CouldNotMigrateTheStartup=>English?"Could not migrate the startup shortcut.\n":"自動起動を引き継げませんでした。\n";
     internal static string CtrlAltShiftFIs=>English?"Ctrl + Alt + Shift + F10 is in use. The shortcut has been disabled.":"Ctrl + Alt + Shift + F10 は既に使用中です。ショートカットをオフにしました。";
-    internal static string PausedLabel=>English?" · Paused":"　保護停止中";
+    internal static string PausedLabel=>English?" · Paused":"　自動調整を一時停止中";
     internal static string TrayVolume=>English?"\nVolume: ":"\n音量 ";
     internal static string TraySaved=>English?"\nSaved: ":"\n音量記憶 ";
     internal static string Limits=>English?"  Limits: ":"件　上限設定 ";
@@ -259,12 +259,12 @@ internal static class Lang {
     internal static string DeviceSuffix=>English?"":" 台";
     internal static string Favorites=>English?"Favorites":"よく使うデバイス";
     internal static string OpenMixer=>English?"Open mixer":"音量ミキサーを開く";
-    internal static string ResumeProtection=>English?"Resume protection":"音量保護を再開";
-    internal static string PauseProtection=>English?"Pause protection":"音量保護を一時停止";
+    internal static string ResumeProtection=>English?"Resume protection":"音量の自動調整を再開";
+    internal static string PauseProtection=>English?"Pause protection":"音量の自動調整を一時停止";
     internal static string QuitVmm=>English?"Quit VMM":"VMM を終了";
     internal static string TrayIconsVolume=>English?"Tray icons    /    Volume 80%":"トレイアイコン比較    /    音量 80%";
     internal static string StatusIndicators=>English?"Status indicators":"C 案の状態表示";
-    internal static string ProtectionOff=>English?"Paused":"保護停止";
+    internal static string ProtectionOff=>English?"Paused":"一時停止";
     internal static string Error=>English?"Error":"エラー";
     internal static string CouldNotRestoreThePrevious=>English?"Could not restore the previous version. Backup:\n":"旧版を戻せませんでした。控えの保存先\n";
     internal static string TheNewVersionQuitDuring=>English?"The new version quit during startup.":"新版が起動中に終了しました。";
