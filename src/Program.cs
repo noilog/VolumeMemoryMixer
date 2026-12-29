@@ -12,7 +12,7 @@ using D=System.Drawing;
 using System.Reflection;
 [assembly:AssemblyTitle("Volume Memory Mixer")]
 [assembly:AssemblyProduct("Volume Memory Mixer")]
-[assembly:AssemblyVersion("1.1.1.0")]
+[assembly:AssemblyVersion("1.1.2.0")]
 [assembly:AssemblyCopyright("© 2026 ノイログ")]
 [assembly:AssemblyCompany("ノイログ")]
 

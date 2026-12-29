@@ -1,4 +1,4 @@
-# VMM 1.1.1 — ビルド / Build
+# VMM 1.1.2 — ビルド / Build
 
 Windows 11 x64、.NET Framework 4.8 以降、Visual Studio 2022 または Build Tools 2022 の
 「.NET デスクトップ開発」を用意し、展開先で PowerShell を開きます。

@@ -96,7 +96,7 @@ internal static class Lang {
     internal static string General=>English?"General":"一般";
     internal static string Appearance=>English?"Appearance":"外観";
     internal static string Outputs=>English?"Outputs":"出力機器";
-    internal static string VolumeProtection=>English?"Volume protection":"音量保護";
+    internal static string VolumeProtection=>English?"Volume protection":"音量の自動調整";
     internal static string AppSettings=>English?"App settings":"アプリ別設定";
     internal static string TrayControls=>English?"Tray & controls":"トレイと操作";
     internal static string Data=>English?"Data":"データ管理";
@@ -151,7 +151,7 @@ internal static class Lang {
     internal static string ShowLabel=>English?" · Show":" を表示";
     internal static string PinLabel=>English?" · Pin":" をピン留め";
     internal static string Default=>English?"Default  ":"既定　";
-    internal static string HiddenDevicesRemainProtectedPinned=>English?"Hidden devices remain protected. Pinned devices appear first in the tray menu.":"非表示の機器でも音量保護は続きます。ピン留めするとトレイの右クリックメニューに優先表示されます。";
+    internal static string HiddenDevicesRemainProtectedPinned=>English?"Hidden devices remain protected. Pinned devices appear first in the tray menu.":"非表示の機器でも音量の自動調整は続きます。ピン留めするとトレイの右クリックメニューに優先表示されます。";
     internal static string ClearSavedVolumeAndSettings=>English?"Clear saved volume and settings. Removing the last output also resets the app name.":"記憶音量・上限・減音などの個別設定を削除します。最後の出力機器を削除すると表示名も元に戻ります。";
     internal static string ClearSavedVolumeOnlyKeep=>English?"Clear saved volume only. Keep limits, background levels and memory preferences.":"記憶音量だけを削除します。上限・減音・記憶のオン／オフは残ります。";
     internal static string Plus=>English?"\nPlus ":"\nほか ";
@@ -193,7 +193,7 @@ internal static class Lang {
     internal static string ReadTerms=>English?"Read terms of use":"利用規約を読む";
     internal static string MixerControls=>English?"Mixer controls":"ミキサーの操作";
     internal static string RightClickAnAppTo=>English?"Right-click an app to set memory and limits. A gold diamond marks the limit.":"アプリを右クリックすると音量記憶や上限を設定できます。金色のひし形は上限の位置を示します。";
-    internal static string AboutVolumeProtection=>English?"About volume protection":"音量保護について";
+    internal static string AboutVolumeProtection=>English?"About volume protection":"音量の自動調整について";
     internal static string AdjustmentsStartAfterAnAudio=>English?"Adjustments start after an audio session is detected. Brief sounds or spikes may still occur.":"音声セッションの検出後に補正します。最初の音や瞬間的な音量上昇は防ぎきれない場合があります。";
     internal static string BackUpSettings=>English?"Back up settings":"設定のバックアップ";
     internal static string IncludesDeviceIdsAndApp=>English?"Includes device IDs and app paths. Other PCs or outputs may need new settings.":"機器IDとアプリのパスが含まれます。別のPCや出力機器では再設定が必要な場合があります。";
@@ -211,10 +211,10 @@ internal static class Lang {
     internal static string ImportCanceledBecauseSettingsCould=>English?"Import canceled because settings could not be saved. Current volume settings are unchanged.\nCheck free disk space and write permissions.\n\n":"設定を保存できなかったため、インポートを中止しました。現在の音量設定は維持されています。\n保存先の空き容量や書き込み権限をご確認ください。\n\n";
     internal static string KeepSavedVolumesLimitsBackground=>English?"Keep saved volumes, limits, background levels and app names.":"アプリごとの記憶音量・上限・減音・表示名は残します。";
     internal static string ThisAlsoDeletesSavedVolumes=>English?"This also deletes saved volumes, limits, background levels and app names. Apps may start loudly next time.":"すべてのアプリの記憶音量・上限・減音・表示名も削除します。次回起動時に大きな音が出る場合があります。";
-    internal static string RestoreDefaultAppearanceControlsDevice=>English?"Restore default appearance, controls, device order and protection settings, and close the mixer.\n\n":"外観、操作、機器の表示順、音量保護の初期値などを標準に戻し、開いているミキサーを閉じます。\n\n";
+    internal static string RestoreDefaultAppearanceControlsDevice=>English?"Restore default appearance, controls, device order and protection settings, and close the mixer.\n\n":"外観、操作、機器の表示順、音量の自動調整の初期値などを標準に戻し、開いているミキサーを閉じます。\n\n";
     internal static string StartupShortcutsStayUnchangedReset=>English?"\nStartup shortcuts stay unchanged.\n\nReset settings?":"\nログイン時の自動起動は変更しません。\n\n初期化しますか？";
     internal static string TheUpdateDidNotFinish=>English?"The update did not finish. The previous version has restarted.":"更新が完了しなかったため、旧版で再起動しました。";
-    internal static string CannotStartProtectionCheckFile=>English?"Cannot start protection. Check file permissions and free disk space.\n":"ファイルを読み書きできないため、音量保護を開始できません。アクセス権や空き容量をご確認ください。\n";
+    internal static string CannotStartProtectionCheckFile=>English?"Cannot start protection. Check file permissions and free disk space.\n":"ファイルを読み書きできないため、音量の自動調整を開始できません。アクセス権や空き容量をご確認ください。\n";
     internal static string CouldNotMigrateTheStartup=>English?"Could not migrate the startup shortcut.\n":"自動起動を引き継げませんでした。\n";
     internal static string CtrlAltShiftFIs=>English?"Ctrl + Alt + Shift + F10 is in use. The shortcut has been disabled.":"Ctrl + Alt + Shift + F10 は既に使用中です。ショートカットをオフにしました。";
     internal static string PausedLabel=>English?" · Paused":"　自動調整を一時停止中";
@@ -232,7 +232,7 @@ internal static class Lang {
     internal static string InitialLimit=>English?"Initial limit":"初期上限";
     internal static string NormalVolumeRestored=>English?"Normal volume restored":"減音解除";
     internal static string SettingsLoadedButAutomaticBackup=>English?"Settings loaded but automatic backup failed.\n":"設定は読み込めましたが、自動バックアップを準備できませんでした。\n";
-    internal static string SettingsAndBackupAreUnreadable=>English?"Settings and backup are unreadable. Exiting without resetting. Protection is off.\nRestore a working copy here and restart:\n":"設定とバックアップのどちらからも復旧できませんでした。初期化せずに終了します。音量保護は開始されません。\n正常な設定の控えがあれば、次の場所に戻してから再起動してください。\n";
+    internal static string SettingsAndBackupAreUnreadable=>English?"Settings and backup are unreadable. Exiting without resetting. Protection is off.\nRestore a working copy here and restart:\n":"設定とバックアップのどちらからも復旧できませんでした。初期化せずに終了します。音量の自動調整は開始されません。\n正常な設定の控えがあれば、次の場所に戻してから再起動してください。\n";
     internal static string SettingsRestoredFromBackupCheck=>English?"Settings restored from backup. Check volumes as recent changes may be missing.":"自動バックアップから設定を復元しました。直近の変更が戻っている場合があります。音量設定をご確認ください。";
     internal static string DamagedFileSavedTo=>English?"\nDamaged file saved to:\n":"\n破損したファイルの保管先\n";
     internal static string RestoredTo=>English?"\nRestored to:\n":"\n復元先\n";
@@ -280,7 +280,7 @@ internal static class Lang {
     internal static string VolumeMemoryMixerUpdate=>English?"Volume Memory Mixer   ·   Update":"Volume Memory Mixer   ·   ソフトウェア更新";
     internal static string AnUpdateIsAvailable=>English?"An update is available":"新しいバージョンがあります";
     internal static string DownloadAndInstallNow=>English?"Download and install now?":"今すぐダウンロードして更新しますか？";
-    internal static string VmmWillRestartVolumeProtection=>English?"VMM will restart. Volume protection will pause briefly.":"更新時に VMM が再起動し、音量保護が一時的に止まります。";
+    internal static string VmmWillRestartVolumeProtection=>English?"VMM will restart. Volume protection will pause briefly.":"更新時に VMM が再起動し、音量の自動調整が一時的に止まります。";
     internal static string SkipThisVersion=>English?"Skip this version":"このバージョンをスキップ";
     internal static string No=>English?"No":"いいえ";
     internal static string Yes=>English?"Yes":"はい";
